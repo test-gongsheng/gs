@@ -12,11 +12,11 @@
       "name": "万向钱潮",
       "market": "A股",
       "sector": "汽车零部件",
-      "current_price": 11.1,
+      "current_price": 10.39,
       "avg_cost": 15.128,
       "axis_price": 10.41,
       "shares": 38000,
-      "market_value": 421800.0,
+      "market_value": 394820.0,
       "priority": "P2",
       "status": "监控中",
       "stock_type": "normal",
@@ -25,10 +25,10 @@
       "atr_pct": 3.54,
       "stock_type_calculated": true,
       "stock_type_calc_time": "2026-09-22 08:51:16",
-      "change": -0.06,
-      "change_percent": -0.54,
-      "quote_time": "20260924161442",
-      "price_update_time": "2026-09-27T18:11:44"
+      "change": 0.02,
+      "change_percent": 0.19,
+      "quote_time": "20261209150000",
+      "price_update_time": "2026-12-09T17:55:00"
     },
     {
       "code": "000878",
